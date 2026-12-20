@@ -1,77 +1,85 @@
-# Today in Nigeria 360° Daily Briefing — Saturday, December 19, 2026
+# Today in Nigeria 360° Daily Briefing — Sunday, December 20, 2026
 
 *Multi-channel intelligence digest covering all trending Nigerian news beats: breaking press, persons of interest & institutional power radar, markets, tech, metro, entertainment, sports, talk radio sentiments, 𝕏 trends, and Instagram reporting.*
 
 ---
 
 ## 1. 🔴 Top National & Breaking Wire
-- **[The Cable]** [ADC: Tinubu hid behind harmattan to avoid hostile reception in Kano - TheCable](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDJQWDh6Q3NKeWNlellTMUhwOUx3amc1ZU5sOGdILUJJWHA2aFlZZ1dvMEpUbjg3QTd5czFXX1ktWnNRdllEaFRMbFhNM29HQTlDVlFJcDl5ejB4eDZVaU5NNHZIbDZZaS1FTnRSRkVBZ2VZMVJxUXBtR1dyQ1RwcVB0QjF3NmlVUU4wdlVpWlVjSUNONGc?oc=5) `NEW`
-- **[The Cable]** [EXTRA: Ganduje asks Kwankwaso to join Kano political leaders backing Tinubu - TheCable](https://news.google.com/rss/articles/CBMioAFBVV95cUxPenJxYzZQR0tZbllvM21PVnZpSzFZZjQyRFFGT0x3Q0JGeEpjcm15Rm5HSXZxSmF5NXE3bXhPLUZOQWI1WFhPTW1xLVdMRzVRNGZBbGwtVFgyUkc1aXhic2Etc3Bnd1pyMTFIUkhudjlpVGdzcXhEMEd0dFR3WktNZkh5VjQwWFY4UV9lZlVnU241ZW9OOGlSVnAtTTd3RFFD?oc=5) `NEW`
-- **[Sahara Reporters]** [Nigerian Army Promotes Ashinze, Former Military Aide To Dasuki Prosecuted In $2bn Arms Scandal, To Major General - Sahara Reporters](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQmctdGx1dHFfUFUtZjdYN2hObUhTYzhQOGZuSzVlSk5ZdmoxLVdhUFUyU0JaWk5uRUgxMmdfVEs0dlEzZ2R5WnJ2U2NqS0hLT19XTlluME1BZzhEWjIxTGZXVWVQR18xbWs5N3NwYkJYdzJEeVM5WWtkSC05WUQ4dE91X1JsbnVQbkdzQjVHT3ktODZaRnRJSHRENllIY1pLMUw1ZGMzRUh3MWR1WkdhYUhyaVRZaWFXUF9BOWpndjdYam8?oc=5) `NEW`
-- **[The ICIR]** [COVID-19: Why Nigeria slipped into fourth wave - The ICIR](https://news.google.com/rss/articles/CBMif0FVX3lxTE4yWWtDbEVBRnBSNzd0dU01U1Y1UklCcEdZdXJkLVpBTE1uUXVqSWd5d192d0ZZU2dQa3BvSi0tOWVNTGdHTk1NQjRPM2RVQk9kdWZJeElyZWVSS1BKcFZDV2FYMXNoSUQzYjNrRWsya2FsYy1DSnlnbk1KVUNLOEE?oc=5) `NEW`
-- **[Daily Post]** [EPL: It's a shame - Maresca speaks on Donnarumma's error against Hull City](https://dailypost.ng/2026/12/19/epl-its-a-shame-maresca-speaks-on-donnarummas-error-against-hull-city-2/) `NEW`
-- **[The Punch]** [Arbeloa mocks EPL referees as Fulham’s winless run reaches eight games](https://punchng.com/arbeloa-mocks-epl-referees-as-fulhams-winless-run-reaches-eight-games/?utm_source=rss.punchng.com&utm_medium=web) `NEW`
-- **[The Punch]** [Evening recap: Lagos gas explosion damages 42 cars, Tinubu reacts to weeping Kano supporter, other top stories](https://punchng.com/evening-recap-lagos-gas-explosion-damages-42-cars-tinubu-reacts-to-weeping-kano-supporter-other-top-stories/?utm_source=rss.punchng.com&utm_medium=web) `NEW`
-- **[The Punch]** [TETFund unveils N10bn research laboratory in Kano](https://punchng.com/tetfund-unveils-n10bn-research-laboratory-in-kano/?utm_source=rss.punchng.com&utm_medium=web) `NEW`
+- **[The Cable]** [Newspaper Headlines: FG plans transfer of 13,000 Arab nomads to Chad - TheCable](https://news.google.com/rss/articles/CBMilgFBVV95cUxQX1BlYUFkSkxmWXBvOFVRUDJlSlN1OXV2d0NVYnlNMFU1a1NWZWpRTTBYZTdINE1VeW5La19HdGdYS2NMU2xHNUNxeGl3aGY3cTluYWJTY1NYOHZkZmw0aXIzZkFsYUg4MHZNVWhadVdrNVlmWnhmY0J1SW8zQ2M4dHVSWk9vMVRKdE5PZ2JFYjNONWFmcmc?oc=5) `NEW`
+- **[The Cable]** [US jury indicts Nigerian for ‘concealing multiple marriages to obtain citizenship’ - TheCable](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1VzaWIxalFqTzlIeUF5NWRWdUY0dGthbUYyWUpod1daNlRqR3UxLUYxVkpRNmpQWG1uZEdnTl9PemVwZXlhLW5xSDFURGZyMUVRZEJqRWxJZk52VjVlazFHbHZiWFFNZ1QybmJfdURaanNKeFZLS3FrNDE5QjE5MHVoeE9yemlkVDktZlpVV0lfWlpzdElTcnF4a2hiUVl6VGpQNlIxR20?oc=5) `NEW`
+- **[The Cable]** [Tinubu strengthening Kano economy, says Shettima - TheCable](https://news.google.com/rss/articles/CBMifEFVX3lxTE92eWhOUjk5U2s2dVIzWHYtMGRnR1BZV0RuSkNUTlpRb21ydWtfT2hGdExZc1ZPY2k5cEJ1S01KV3otVGlBZ29kb21ka2VhaVhOU1EyOEwyUjYyZXRYY2UyQkpOYW00VnRzM2lITEVQTmVodW83bVNSS3o2eko?oc=5) `NEW`
+- **[The Cable]** [Anambra 2027: From 0.8% to outright victory - TheCable](https://news.google.com/rss/articles/CBMidEFVX3lxTE50QUhuMjBTQ1VPQ0UtaHVXRW04WkVqZy1Qa1lhVW1ueEpIZ0hXY1dZMGF6b0UyNVBmYUpmdDFTS0o5cW1ZQ1c5MXFpWkxCdmlNOThReGE3OVZHdVVjTXF3dlk5clkwYU8wSk9kbWFoS0JoWFZG?oc=5) `NEW`
+- **[Premium Times]** [Ebonyi Assembly impeaches Speaker - Premium Times Nigeria](https://news.google.com/rss/articles/CBMioAFBVV95cUxOcXpnRUMyWjQtUGFuVGFQc01YUThXNGdHMGk0Q3lic18xSXZaLW1KVmJEUFp4U0hOazNnczV5dUxteWJwZzdNWlYwM1FJZUZQV29UeXhpaG8xU3VuWG9VdWxyOFF0eHdfTFJidmtmYmVUOWJXUXIyaTl1UjI1bzFWZktNQWZUVUl1WkxfZVRLVy01SExvZkR4T1ZxcDdnN1dH?oc=5) `NEW`
+- **[Premium Times]** [‘There is no excuse’: Arokodare apologises after costly Ajax red card - Premium Times Nigeria](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcEpJeXRNS2NLVk9sWWpiU0FRUHZSVFRCV0NtUW45TXU0VHhtQ2ZGZU5DWGJmRVRod0ZBbHo0cDc1ejJCX1QxNnVfbk5YX0NGV1FLTUgxbWVqXzY3UmdwS29UcVdWSVo2OU9XOGVwaW52dFUwX2hJS2cyUlRSbGs1d0owNzUtTkhmRWFxSUt3Um9JQlZHaDNIT1ZqRFpYVnB0SzFRNGdLZnJUUGVuaGJuNWRQRUV5X2VIcVdoRVV1NjRzQQ?oc=5) `NEW`
+- **[Sahara Reporters]** [Articles - Sahara Reporters](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEN1ZjVmMyU1AzQkMyQ1VsVUlxVmNwSGhpY2pPNmVDNnZKWkg2S1pIS3JUdlFnN1pzN2t0VENycFdJdkEybDlwU3c1bXprSXF3RkRTX2VnQlctZw?oc=5) `NEW`
+- **[Sahara Reporters]** [Articles - Sahara Reporters](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6TTFlX1h5SVRCOEt0V3ptVHB2ampmM2FmRmdSQmFzYm9abnBZNDNOYjRLMFRIckFFOFoySlZuZDVkU0tMVlhtNS05WlJlLTREdnBnbXk2UUlpZw?oc=5) `NEW`
 
 
 ---
 ## 2. 👑 Persons of Interest & Institutional Power Radar
-- **[Bola Tinubu (Presidency & FEC)]** [The State House, Abuja](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUp4aGI2aDRPUnZHemFyRWs5Q0plVkh3UVdacDJ5VUlpS2VFSm9JT3RmNkRZUWVneEpfdnZINmdKWlNuUmxiMjE3TVpCdXhibXZIT2xPOXZtcFZxM3JfVFJ2TGZiMWozQzZ4blVzYWRDMkhNTGI4QVRmMHkxRDNKeTQ0X3p3RlVYRFFXejJSekFWR0xkX0UwdGJUZUJFMVcyQ0lDWHJnVzA5WWFFTzgzXzFvYUpHdGk1SzNZd0JxTnNzUXpxcTEyMU1ZRng1QQ?oc=5) `NEW`
-- **[Peter Obi]** [Oborevwori, Peter Obi, Ibori, Okowa, Imoke, Niyi Adebayo, others bid Uduaghan farewell](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTTMzMTB0WWRENDJSUUI1bUR5eFhKbjNoZTU5YWJBUWZGLW5OVFQ1WlN6YVdQc3NmUGhWdElBNVZ2b09qWVowb2lrSXA3bGRzNkd6RWYzdTVDTkZ0TWJtRk1OVDMwUXJPamRlcXBBczQ2c3M3TzU5cloxSldVTEFBMU1mcDdfenFIOXM1MTNzakxLTnlhNWtTZGhJbmY2d2NkM2htQmhCYmlIS0lzYm9Vci1pQkhRampL0gG-AUFVX3lxTFBrb3Y3YldUYXp2T01yYzVWbHRhTUtUVDJCelo5Q0x4anNULWY4NmdpcmswSl9FaDFLemFJZEdScmFfX2RpcktFVlM1SkJjT0I4S1pqUENaUkl4dDY0R1VrWktVTWtONlA4S3d5N0J3UUNJMjNVQlEyM1hGSnZDNHVwVkhQVVJzZHFGU0Z5OE5FT1dIa3hzX0VoTXpjWXhOeWNFQ1l5UTdONTRZR3lHWTdDRTFrcXh5VnRIYm9qcEE?oc=5) `NEW`
-- **[Atiku Abubakar]** [Three Scenarios for Nigeria’s Knife-Edge Presidential Election](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSWQxU25TRUdxWjJzc2xJdzVpLW9RNi10TTZ4bXdwWjlhX2M0b1FfSzh4VHFLelZwT0RWX3RwNmU1TWxUcTJUai01alNZbjVvcU1aSkNzbGw2eG9RM3RHUjJXRFkwcTF5ZTgtY0ZxYTktdXVLVTk5bTlWVVJLNlVseFpmM0xRNWZ6c3ZjR2p3UVBiaDZ1cTZyWVFLOS1FaDRTQzZQMjNLWF90c24yVk9CYm0tM1MwS3RXR2IyeFBkMDA?oc=5) `NEW`
-- **[Omoyele Sowore]** [FULL LIST: 10 Key Promises Sowore Makes to Nigerians Ahead of 2027 Elections](https://news.google.com/rss/articles/CBMioAFBVV95cUxPV0ZPdFJ0T2ZoZjdIVkFieU5zYS05OWpkV2VjUHBSRUNmNHZFdGZJb1JiU2xVNW41WGRweTdCTFZfSDU2SGoxTlkzVDktUEpFc1pnVjh5TjdXajR4b0x1VjUweEJHVUJpR0loTTk0T3lNX2FkcTJPTDY3VW1UZlZfZ3JRMjR0RzJGSEw3VTI4MTJxbHBLMWp2TkliWmZtbUlk?oc=5) `NEW`
-- **[National Assembly (Senate & Reps)]** [TRIBUTE: Saraki @ 64: The Man in the Arena, By Yusuph Olaniyonu](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVlZjVkllalZhZm1PVlBNZ3o5S3g1ZUFMZWp6RWpIQ3ljY3o0Rk53OHIwVUxmSjl2U01qUzJ6QTU4NlFXOVpURjNBS3RERW9SY084aUR4Qlc0dm1Id29RQ3l4ZTVmWFAxb2NWbTdyNTJ5dG1DTDJfSExHNDN5QXUzOTQ3X0hLQ0l2aUhXM1hrUW9weXVOdlV5R1JBWHNsSXFXc1hSbXYzOWFNRFhiX2NfTTgtZUJfYm9qV1c1eWhfVkl3LWM?oc=5)
-- **[FIRS & Tax Reform (Oyedele / Adedeji)]** [Nigeria Eyes Eurobond Sale by January, Finance Minister Says](https://news.google.com/rss/articles/CBMisAFBVV95cUxNcklvMjRITlJiR01jdDRnM0tPRHlsY1ZYaEg1RXlLeW5CV0gtdHFnaFBqMndKc255TW1GVXV1OVQ2WjdEUGZ3QkM1OFR4SEhZTFNTVC14Y0dtS3dFaTVpdWlTVkxQVDloOGVtWlo1TWRCTTdRdTZuMC15d0Z2eVhueVFINW9vUmVXX0lEZTNZYUlyUC00UTkyWnVDMUFDS1h5RnNnVjduNmhzeTF1TWZ6dQ?oc=5) `NEW`
+- **[Bola Tinubu (Presidency & FEC)]** [Nigerians in West Africa Back President Tinubu’s 2027 Bid](https://news.google.com/rss/articles/CBMiggFBVV95cUxOeTI0MVdjV0c2aDNwai1XSkQzR05tZ0JIdjNCc2pqbTRYSW9pTnpuc182N3g1YTZ6VktqZ01WNVFodWt1ZWNzV21lUHpIZDJETUtSb2JlUEk0MkJKam9PWW5HRnlIUU5QR2l4TnFETnF6X2FQMThmbF82WGhSangzZlhn?oc=5) `NEW`
+- **[Peter Obi]** [2027: Allah kaɗai zai hana Obi da Kwankwaso kayar da Tinubu, in ji Buba Galadima](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLU81UkhyMGVFZjVQZmRsZTVDNUVoaUpuNWFFb1RnN3A5ZlgydmhoV1FCTHpMcnY3N1IzQ255LWxCcmFXTFpwbGRwc25VeFlIV3hOcEJPUFYwMW5rMFc4Vy1JN2M2NmQ5RlcxeFhKVXR2ei1mZEFxUmlzLWFuYjU5UXZEOVR5eHVDeWRoRk5abjZwelFnYVhnU21ZU1N4N3VER3dSLVdvT21iY3M4Qmxpc0I5eUNFcGlBUmtiMGRrc3Y?oc=5) `NEW`
+- **[Atiku Abubakar]** [2027: Bloomberg Projects Possible Atiku Victory or Tinubu Re-election or Run-off With Obi](https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2tpYmdKQUN5SnV1ZzI3UTRBVWZyNjRRZnMtNnZ5MC14c1hydGhnQUxOUFdpdEcyTDNlWkh0Q1hOSkh0ekl4eXM0OTgzVDdDQmZYbVZ6TlNQTFFmR012cWNzSFhVNkotcHp6UUoxaVdpcnZRUVNqTXlNT3FUdWR4cFRLZDk1T2s3YTdTQktQcnhHQjc4RF9ISy1TZ2pMa0Q4OU9BSzNPTUtMZ2p4bnZWSzY1aXpaZTJGVXFfLW1mckh4eVZhRmF3?oc=5) `NEW`
+- **[VeryDarkMan (VDM)]** [VDM declares support for Tinubu, alleges opposition plot to rig 2027 elections](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUZwcG9IX1NhWUtFUXNYbnVYa3dZRHMxZ3VtRDdNRTlzd25xOG9CY25iQUJhNS01eUFHd0EyYVBwRXVtYzlKNGRTYi1XUnRrSnpnTWUxdUYtaFRIWE0yTUxJMmFUeDYxNHRkRGZLM1VHVVZmblA3NGhEMTdTWDNBZ1lRVjAxU21vd1BsWDRkcENhZTkzTThIZmlDSUczck5RdEpjSjZESThIdHRBdmQtMnYzemhHdw?oc=5)
+- **[Omoyele Sowore]** [Sowore Unveils 10 Major Promises In AAC 2027 Manifesto](https://news.google.com/rss/articles/CBMihAFBVV95cUxPanFESm5qT2FubU0tNHFxSzUwT2paX1pGRW83QldRSHFReFRKWUFkTklyS0ZubEdfY2ZNcXlqcVVERFB4cXoyYmJiZW9FMXZSOENBS2RUZUljNEt5WUk0V0hKbTV1U3BCS2lMRzhuUVd0Qm5hRXdXTUtyUXZ1dFMyLXgxWEg?oc=5) `NEW`
+- **[National Assembly (Senate & Reps)]** [Review Cybercrimes Act Now, Ojo, Adeniran Tell NASS](https://news.google.com/rss/articles/CBMifkFVX3lxTE96VHpxSGFqOV9oQTBUdEVuMFhwX2duaUxjb3JhZzdScFd6eHhtS3N0dXE4QVVEaUxYdFZMV3dHUmJPSGpBa1Fvb1lBS3dpd2FwNVRWTGVZZ1podXNsVTlTb3o5Zk1md0JEXzJiTUVzZ1dnelh4a2haMWNldEZrdw?oc=5) `NEW`
+- **[FIRS & Tax Reform (Oyedele / Adedeji)]** [Taiwo Oyedele: Nigeria sign tax orders to reduce transportation, food prices and protect small businesses](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LajNwRjZtbFBWV1lDdVo3RG9sVHluVGY2R2JDQ2U0ajZHZXl4TEJTVE01amFZZWR2LWk2SHRkY0Q1ZGRYX2ZfR2UwdG9jLTh5QzE0ZHdJZFNYTVVaOFHSAWNBVV95cUxOM3pxUE9rcGhrd0FBaVNZRWt6U04wbVI3Y1Jub2JkcjRwRk1SYVpJQy0ybnF0NldiSlRvOEJSTFMyZWx3elhLXzdCb0FILVBmNTcxNkxoUWJ3ZDdnRkJLMW5kX00?oc=5) `NEW`
 - **[NDPC & Data Protection (Vincent Olatunji)]** [NDPC seeks more lawyers to tackle data breaches, strengthen data protection compliance](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTmpDOGpad2pCMnotMkIyN2o4cmZ5QWhQdU80aFhxSDhuWGFicUhVSzB3M2syN0VpNlh0Q2o2ZFhUbU5iVkJkN0otd21xaGNBbGVXRUI2VzJVUHhhWlVieURpbklRLUh4VG1YVk15MUUwTGJhN05XeUpNS2VWUDMzeTZlek9FMjNibC15bjJObklDRlNGbDY2UjZuTGJ4YU1KVWpSWDZULVBOalBYcXNMRzhvY1hfam13RTZNTFZnMllFRXRfSTlLYzhydkhPaGp5bGN4VG44WE00TDg?oc=5)
-- **[NNPCL, NMDPRA & Dangote Fuel]** [NNPC, NMDPRA sign MoU to operationalise Nigeria’s strategic petroleum reserves](https://news.google.com/rss/articles/CBMiswFBVV95cUxONEFSZTNyQjc1MjllVkVyZEE3V3UtLVl3NUI1MHFMcjRUSUoxVjZFbG9IcEk0WTlPMkdfQ1MwTEpVTXlWRXhqLXAzZ1QwNGlBVHVEX21nTExRRTk0al9WX3loQXgwVG1RcVZrR1JLMkJCYTd1Z2hqQ1JHbDYwZlJPVEFaYmYyTVpCY01nR1Q1OHVLS2I1SVZfZjItSkNOUDhzdlc1S2xYOEtZMDBvX21hUlJlcw?oc=5) `NEW`
-- **[National Grid & NERC Tariffs]** [Nigeria’s National Grid Collapses For Second Time In Two Days](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ0N2Mlh5dFZEWlAwSHItX3FmbVM3ci0xMzVPTVdFVDVGWW8tTHZ6V0taOXJDb3lCT3BrR2tQSVoySGVJd1lQWnhsSXJZYXpjU2dQSjBUeS1xRHJRNFdaN2Jad2tha1FEUmM5QlpxV0lGZEM1bGlfeEtjU3ZtVHRXWl9zR3VrNXJ0QUhKU2x5SjhZYUpUZW5JaGJ3c25LUWNI?oc=5) `NEW`
-- **[CBN & Monetary Policy]** [CBN’s new regulatory rule book takes off January 2027 –Cardoso](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQlNxTW1UWUhyLVotWUVsdTBqVzU3bldrT3RMaGxMN2VFbk1jaG5JS253UGM3ZlRmNHozSUpuMGs2YkctVmhfRTlYOENBWnphSVJOSnNWNkZlSFFsRFpfY2pRNzNISHlDNU9EZU5QbnN2U1kxQkZJazh1M3NJbXphNFhaaUgwUWdiVzZULTd1VGl4a05zTlHSAZsBQVVfeXFMT2JaaHNFWERNeFM4Q0MyQlN3ZzhVNVFtRExGUzFsUDQ2bzdpSGUyZ1NlcDItQzA4TEZIb0FkTUdrV2RoUjdMWU1WNXkzUkFVR0NEaTJtcVhvclk5a1ZFcFd1VVQtUzN4THREbXZfQVcyVGZrMXg5WUdzRm1rRWxLVEcxUFZhWVdYbXF5Ry1jVW56RnVSclU1SWJmTGM?oc=5) `NEW`
-- **[Judiciary & Supreme Court (CJN / NJC)]** [Upholding NDC registration by Supreme Court Has Shamed Enemies To Nigeria](https://news.google.com/rss/articles/CBMingFBVV95cUxOeWVLWjU0TmlZd2RNbXZFZlI2dHhFRGluVWszRG1BOENiNE5fQ2htVkJQcDNQdm1YYncyVkJ1SE5kZWp5YzRDaHVRLUxBTDRIODY1eTJEWmpsT29pRXNmc2RYdm5sOXdNS2VRZGRuRG5RUFRIOGhfSk56amNDWlBQY29EcG9pNFl3NU5jN2FWMzNkcl9XQUJiZ1ZjY1M3UQ?oc=5) `NEW`
-- **[Security, Defence & Police (DHQ / NPF / DSS)]** [NSITF Pays N404.8m Compensation To 84 Police, Customs Personnel -](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdVd2UDFpTmVrSW1GSmpNeFN6VmNGN1RhZ2tWdDhxdjdxXzloUU5rSEJzb2xHR0tEcldwS0dWczRIeEpZRGxUOFJKQUpNQXpPR3EzNW1ZREdkbThpNmxweWdyaWlSQ1FDTnhTakhqdnJlcnBWcXZFcEMtdmU1QUNqbjBSQTU4N3hDRW95SkdZUQ?oc=5) `NEW`
+- **[NCC & Telecoms / ISPs (Aminu Maida)]** [NCC Seeks Stakeholder Input on Framework to Protect Fibre Infrastructure in Nigeria](https://news.google.com/rss/articles/CBMipAFBVV95cUxPeG51NFprTGk1LWtITlp2c2hWVGp0LUJCYjZHcG5wMklmajVTNXZfOUNNaDJpb1N4NWpRUlg1SDJXc3RoVTNUQlJUa1pwRXRuWlNxbkcwY2hMMUFNMkNnMnlZZ2NBNmlNYlJXcVhaWk1INGR6TFNLSVctZmRqWEdQMzlFbXIxRDljU1l3LVR3dURTMmlfSjE4UngtZVdwWmZ0YWlBMA?oc=5) `NEW`
+- **[NAFDAC & Drug Safety (Mojisola Adeyeye)]** [Reps pass vote of confidence on NAFDAC DG](https://news.google.com/rss/articles/CBMifkFVX3lxTE1hazdFU2JVeU1TTW9BYmRmSVdBRE1qX2ZkR04yRk1mVjZJekUyR04xYUlLMThTM1BNR3hyalNIb2VFVkt2RW0xTmRPN2V2YTVDQWdENlh4OGZCRDhPUmxFRi11aDI4WTNPNGQ0QTc4RDJicDBfSnNRSVVySTBpdw?oc=5) `NEW`
+- **[FCCPC Consumer Watch (Tunji Bello)]** [Nigeria risks cross-border cartels without AfCFTA rules – FCCPC](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWTIyei1CQWU0bDA3SmFUUjRPMmdNM19LYU56cUl0UklnekEzcHBfaXhFVFZGTUh6aUZkWDA1ZUN4dTA5WWdvNHJJeDl2SkdHVnYyX0t2QzlVSENWUTlYUVd6Mm1WOHJLa2Z0Y1MtamNwSFlYaXJLODhfWXd6d3RfU0ctVzBwX1NYd0VKSE5B?oc=5) `NEW`
+- **[Market Women & Traders (Iyaloja / NANTS)]** [Nigerian inflation continues gradual decline before January's election](https://news.google.com/rss/articles/CBMirwFBVV95cUxPV0lOSmd6NWhqeHlfUFpCdHV1akVKX3RvRjJTaU1SaUJiSFMwS3pUZjhWT1FPNERwM002cnZTZEtYZm5qODlWX0lmYmVtV0RaMV82OHpLNjVCeExCUEZSS0ZadHpFcGZtLTZYNklkTExiWmpnN2JybXM3NXdzTTVMZ1B5NEV1cU9xNWdoRFVDRlY1UjlxaVk3WWhxRzlVYzN4UjZJU2JfdmJZc1dPSURN?oc=5)
+- **[NNPCL, NMDPRA & Dangote Fuel]** [NNPC, NMDPRA Partner To Establish Strategic Fuel Reserves, Begin With Suleja Facility](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFY1T1FjRkhMaExEcGZVNm9ULXpEa0tCZ2x6UjVrenV1cUpNekJvUk1HdUkwV2JmN18xX3BMQ0U2d2RJUmlEZm95d0N3VXZhMk5weFRoRFF0ZjI2MV9MeEZoWVBXSmpEb1FPRXF3aTFqSDZTUGdEM2xlNGpxMng5aGtPOHdTSVVIVnpuTFc0RVM0NGhtWjJLc2FMMFRpMkl6WWFPNDdqN1I?oc=5) `NEW`
+- **[National Grid & NERC Tariffs]** [National grid collapse: Nigeria power fall leave millions without light](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZUmpseVFOWkx1SlNmVHQ3Q3QzN2o1eVFxX1dTOGlnemJiWDRGOU5DbFpIa29zNHRpLUo4cnFzcVNTNmU2SVNyV1FQSmFicTJkb25HOFJEb1hjVjY0RVHSAWNBVV95cUxQZHV4bTFUOXJfMmpPZmFUbXBYRkFjNEtzZng5NHE4Z3RQSTAtMy15bXlwdUlpS1JPeUkzWk91NURIUG11SFdYRm1MR3VCNTE0amg0WXZsdGRhbG1EeVFsWXBMTHc?oc=5)
+- **[EFCC / ICPC Probes]** [Can EFCC Freeze Your Crypto Account? What Nigeria’s New Virtual Asset Rules Actually Say](https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVFOamZqMnpFWnh4VEpzZkQ4OEdkVnRSMWM5T0ZfemRpZzNnOU43TUoxUTFKYkRKWnpscmIzU2poZnJkMk5pOVRQbjhzWFp6Q2k2VG9ZODgtMGRDSlNPQ29UMjAxM3o5ZFpYWnBHcjhYOVVwemxEOC14R1pLSVFlLUJ3S2dUVk11Vl9MM09keDNEcXFvOHQwWjcxd3htMFo5a2wwYXBydC1Dc1B4VFE?oc=5) `NEW`
+- **[CBN & Monetary Policy]** [CBN, Police Arrest Naira Hawkers, Recover ₦6.8m in Edo](https://news.google.com/rss/articles/CBMingFBVV95cUxPUFpWVWlNN2RDc2kxNnFrQ1Z6b28tZ2tqTG96blBfTVNoYzdqeFM4ZGFVeDgzanBIUWdxemd2YXUxcUo3OXlwdTNuc2xyVUd2LW1uWnZKSzZsSWRYQWxsamo4QUowOVRNd0N0Tk02aXlkeWJVaHNlWGJDelZTTmlSMS1yY2xqT3VnbEFJdVN1Tnc3TzU2UTAtYkVTX1MyUQ?oc=5) `NEW`
+- **[Judiciary & Supreme Court (CJN / NJC)]** [Supreme Court Upholds Registration Of Nigeria Democratic Congress As Political Party -](https://news.google.com/rss/articles/CBMirAFBVV95cUxPVFdGQU8zM3FNbThLVk83elBEUUxjZHJVTWc3amFUVDhUdU9TVWRfTHBORlVVdU93eThRaHdGR19VNW5mdW0tQ3gtMElPdERjOGJMQk1mUXRtN1F4V2RJbEtESVFiaDNlTVVrTHZzNVN1dnBFTGRnemxqLWlHS2dJODZtVlNYaGtaNGQxM2VEbVN0Rk9LMmJ0dDVuZVhNX1dJeTByWU9hTlh6a1JK?oc=5) `NEW`
+- **[Security, Defence & Police (DHQ / NPF / DSS)]** [Nigeria Police enrol employees' compensation scheme, disburse ₦31.78m to 36 beneficiaries](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbk4tcWt1NHRwNmwwcWZtd3B4SVVfb29XeGZveWh5SkVabzlyR0hGOElXS1R6OWNLblZ0N2J5WG1aRm9BNEpveEVrLXFBM2htZWxPYjUzLWU1SG52VDJ3WThQNnhFQ2JPcnVQeFVpaXRoNUk5NFhUQ1pZRE0xS3VHZWZBc0duUEY3MmZ0Zk5LZE5uLUxzdVhwWjk1blE1a2l1NzU1cmlGS1FEZGJETEY2MVgyMzMtQWd3?oc=5) `NEW`
+- **[Customs & Borders (NCS / Adeniyi)]** [Nigeria Customs Promises Improved Media Engagement](https://news.google.com/rss/articles/CBMiekFVX3lxTFBscUR6Mk1mTkVrSnVsemYzNjRWTUU4M29fMGhrb2xWcXRLNTVpZDR4aTN3V2hxczVUV3JHQmNBaG54dWMwendWakR6dEw4VExmaElPVWNwNktBRzZMc1lJRXFzOTlxb2JRek4wZ0dWcGQ3ZDE1QUJvYUJ3?oc=5)
 - **[Labour & Professional Bodies (NLC / ASUU / NBA)]** [NLC SECURES N70,000 WAGE AWARD FOR NIGERIAN WORKERS](https://news.google.com/rss/articles/CBMifkFVX3lxTE1hY2xBMElyZ3RhYXBtaGllb0RSSVQ5MEpwUGpWcjUyUW92WHdpVHQ3T3hjYmRwU1R1djZJdGhkWXQtZVowdEthSUpkdUtDZTd3akhfSWRmYmF2cmpBWFM3aXFLVzFFY09KQ09nQTR0QUdWOFFqVjNnM1lIVWRmdw?oc=5)
+- **[Public Health Alert (NCDC / Epidemics)]** [Tackling the deadly link between cholera and malnutrition in north-east Nigeria](https://news.google.com/rss/articles/CBMiogFBVV95cUxPdHNYWkVoakUwNzhva19oV3VTelFxcGJjUnB1MjRsUW9CRHlpdWVoSWpvS2E4b0NkejI2c1JpeHdTWm1VV1hoX0U3OWZwcHNxdWVxQmZsTnVTbkxwWVJEazdEYzl3QThWdzNZWVFLMldYMmFFNVc4dkhwN1NyMVVKVy1BV1VFeXpxVnpUcG9VcGtMbFhqamJQSTAxSTJCTGRWVUE?oc=5) `NEW`
 
 ---
 ## 3. 💼 Economy, Markets & Corporate Nigeria
-- **[BusinessDay]** [Man City beat Hull to cut Arsenal lead to three points](https://businessday.ng/sports/article/man-city-beat-hull-to-cut-arsenal-lead-to-three-points/) `NEW`
-- **[BusinessDay]** [Mourinho rules out Endrick departure amid playing-time concerns](https://businessday.ng/sports/article/mourinho-rules-out-endrick-departure-amid-playing-time-concerns/) `NEW`
-- **[Nairametrics]** [Nigerian Bottling Company equips around 19,500 young Nigerians with skills for employment and entrepreneurship](https://nairametrics.com/2026/12/19/nigerian-bottling-company-equips-around-19500-young-nigerians-with-skills-for-employment-and-entrepreneurship/)
-- **[Nairametrics]** [EV growth will cut Nigeria’s transport costs in 2027 — inDrive Nigeria boss](https://nairametrics.com/2026/12/19/ev-growth-will-cut-nigerias-transport-costs-in-2027-indrive-nigeria-boss/)
-- **[Nairametrics]** [MGE Realty returns as a sponsor of the Nigerian-British Golf Tournament](https://nairametrics.com/2026/12/19/mge-realty-returns-as-a-sponsor-of-the-nigerian-british-golf-tournament/)
+- **[Nairametrics]** [FG moves to document Keana salt festival for UNESCO heritage recognition](https://nairametrics.com/2026/12/20/fg-moves-to-document-keana-salt-festival-for-unesco-heritage-recognition/) `NEW`
+- **[Nairametrics]** [FirstBank CEO urges Nigerians to buy local fashion, beauty products to create jobs](https://nairametrics.com/2026/12/20/firstbank-ceo-urges-nigerians-to-buy-local-fashion-beauty-products-to-create-jobs/) `NEW`
+- **[Nairametrics]** [US indicts Nigerian over multiple marriages in citizenship fraud case](https://nairametrics.com/2026/12/20/us-indicts-nigerian-over-multiple-marriages-in-citizenship-fraud-case/) `NEW`
+- **[Nairametrics]** [Tinubu, Obi, Atiku’s plans to tackle power crisis, estimated billing](https://nairametrics.com/2026/12/20/tinubu-obi-atikus-plans-to-tackle-power-crisis-estimated-billing/) `NEW`
+- **[Nairametrics]** [APHPN, UNFPA sign MoU to strengthen public healthcare delivery in Nigeria](https://nairametrics.com/2026/12/20/aphpn-unfpa-sign-mou-to-strengthen-public-healthcare-delivery-in-nigeria/) `NEW`
 
 
 ---
 ## 4. 🚀 Tech, Startups & Digital Economy
-- **[TechCabal]** [The most important global mobility trends to look out for in 2027](https://techcabal.com/2026/12/19/global-mobility-trends-africans-2027/) `NEW`
 - **[Techpoint Africa]** [Kenya places ABC Bank under receivership as capital hikes and digital finance squeeze smaller lenders - Techpoint Africa](https://news.google.com/rss/articles/CBMiakFVX3lxTE02cWFiSFpjTFVGZzdmVzBDTGRndUduVHV0b1FKRFZuMXR3cWhhV0E0Q2JXcHlGZHBzRkFOdXVxWmdDcEo4Mms4Xy1yeEJBUnEtS054ZlZQMjhjc3JTV2dXNVVmb3d3ODJTZlE?oc=5) `NEW`
-- **[Techpoint Africa]** [Chowdeck raises $21m Series B to expand quick commerce beyond West Africa - Techpoint Africa](https://news.google.com/rss/articles/CBMia0FVX3lxTFB5M2EtMndzZzNGTjdtU2N3eWlEVGJudGpvdHdoa0dGWkEzZ0J3bUJBdVpwbmtfLUNEMUFJS0MtZkREMzFaZEp1MDQwank5VlR2ajc1dlJYTFM0NkVxTFQzWnRQRGpRdmFFR0FV?oc=5) `NEW`
+- **[TechCabal]** [The most important global mobility trends to look out for in 2027](https://techcabal.com/2026/12/19/global-mobility-trends-africans-2027/)
 - **[TechCabal]** [Why Kenya’s Uber drivers are chasing cash over card payments](https://techcabal.com/2026/12/18/uber-cash-and-card-ride-kenya/)
+- **[TechCabal]** [Africa’s climate-tech boom in 2026 was built on a handful of big deals](https://techcabal.com/2026/12/18/a-handful-of-deals-drove-climatetech-boom/)
 
 
 ---
 ## 5. 🏙️ Metro, Society & Security
-- **[Daily Trust]** [Tinubu’s weather excuse shows lack of confidence in Kano APC – Kwankwasiyya](https://dailytrust.com/tinubus-weather-excuse-shows-lack-of-confidence-in-kano-apc-kwankwasiyya/)
-- **[Daily Trust]** [2027: Edo PDP Declares Support For Tinubu, Inaugurates Rainbow Coalition](https://dailytrust.com/2027-edo-pdp-declares-support-for-tinubu-inaugurates-rainbow-coalition/)
-- **[Daily Trust]** [Kano Rally: ADC dismisses harmattan excuse, accuses Tinubu of dodging hostile reception](https://dailytrust.com/kano-rally-adc-dismisses-harmattan-excuse-accuses-tinubu-of-dodging-hostile-reception/)
-- **[Leadership NG]** [Kano APC Rally: Makinde Campaign Claims Tinubu Was Scared Of Being Booed](https://leadership.ng/kano-apc-rally-makinde-campaign-claims-tinubu-was-scared-of-being-booed/) `NEW`
-- **[Leadership NG]** [Burna Boy Honours Police Invitation, Hands Over Taser Gun](https://leadership.ng/burna-boy-honours-police-invitation-hands-over-taser-gun/) `NEW`
-- **[Leadership NG]** [‘Only Kwankwaso Is Missing’, Ganduje Urges Ex-Governor To Join APC](https://leadership.ng/only-kwankwaso-is-missing-ganduje-urges-ex-governor-to-join-apc/) `NEW`
+- **[HumAngle]** [ISWAP Taxation (I): How ISWAP Makes Civilians Pay for Permission to Work - HumAngle](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWFZydzNaZmQwNTlpbVdaZnh1RzNpbGJrQUxFQnJUQkpCb1VZQ2l5U0RRbVprWEN1NGN4YTl2a3JpekxxaTJ6Rjl1WW1OWWY0ZVFjRjlSc3Q1R0wzR1FiQWpPMDUtQTNYVk5ob3JkcmJqd3c5Y1pSU2JOOUF6QjFpcklhOVotNTY2Yy1wNmhNTWZuQzBXTl9TLVVtNlJPUm9u?oc=5) `NEW`
+- **[Daily Trust]** [ADC kicks over police advice to postpone Kaduna rally because of Remi Tinubu](https://dailytrust.com/adc-kicks-over-police-advice-to-postpone-kaduna-rally-because-of-remi-tinubu/)
+- **[Daily Trust]** [Gakpo leads Liverpool to EPL win over Tottenham at Anfield](https://dailytrust.com/gakpo-leads-liverpool-to-epl-win-over-tottenham-at-anfield/)
+- **[Leadership NG]** [2027 Polls: NUJ FCT Tasks Journalists Against Fake News, Distributes 500+ Bags Of Rice For Christmas](https://leadership.ng/2027-polls-nuj-fct-tasks-journalists-against-fake-news-distributes-500-bags-of-rice-for-christmas/) `NEW`
+- **[Leadership NG]** [Lukman Settles For Consensus Rallies](https://leadership.ng/lukman-settles-for-consensus-rallies/) `NEW`
+- **[Leadership NG]** [What Happens To The Kaduna Refinery?](https://leadership.ng/what-happens-to-the-kaduna-refinery/) `NEW`
 
 
 ---
 ## 6. 🎭 Entertainment, Culture & Lifestyle
-- **[Punch Ent.]** [Arbeloa mocks EPL referees as Fulham’s winless run reaches eight games](https://punchng.com/arbeloa-mocks-epl-referees-as-fulhams-winless-run-reaches-eight-games/?utm_source=rss.punchng.com&utm_medium=web)
-- **[Punch Ent.]** [Evening recap: Lagos gas explosion damages 42 cars, Tinubu reacts to weeping Kano supporter, other top stories](https://punchng.com/evening-recap-lagos-gas-explosion-damages-42-cars-tinubu-reacts-to-weeping-kano-supporter-other-top-stories/?utm_source=rss.punchng.com&utm_medium=web)
-- **[Punch Ent.]** [TETFund unveils N10bn research laboratory in Kano](https://punchng.com/tetfund-unveils-n10bn-research-laboratory-in-kano/?utm_source=rss.punchng.com&utm_medium=web)
-- **[Punch Ent.]** [Newborn baby dies from cold in Gaza – Official](https://punchng.com/newborn-baby-dies-from-cold-in-gaza-official/?utm_source=rss.punchng.com&utm_medium=web)
+- **[Pulse Nigeria]** [10-man Barcelona end 2026 with resounding victory over Real Sociedad - Pulse Nigeria](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFJxa3YxZXBHS0E1RXBISE5LSmFURWFjdTBGRUNsSlVqN0RNdmpvOEllLUFhemxPWEtxQ1Fxb0tuWS14anVzb0ViOFlKZnZTb2dBSDE5Y2dOb185OFdBMEN4RHlCSmEybzI1VDNUVDN5STRzZkdIa09Ea0N3eURkSVNOeEFKejRYbEZ2OTlqbkZPalZsU1VtaldjN09GQWZoVHJfZDFZajNCQWpINDFrTHR0MXp3Zw?oc=5) `NEW`
+- **[Pulse Nigeria]** [Ademola Lookman returns from injury - Pulse Nigeria](https://news.google.com/rss/articles/CBMiowFBVV95cUxQam83cDBKQ1gzYkh4QS1GQlVDakhCenYwdUEtTGgyRDRybjNUd0VLUE9YNE1hc2ZaWVJqTWI2TC1kOWJGR05PYXJ2UTlld25SWXJ3U3NiZWEzV21YVk1MMUZ2b3NhY3c5TzM1MXdIWEdTdHRCcDUwc2NzSEFMZExMZF9vNXlRZUNXMUhPMHdjeFdtbDdqeXMzTkFzUy0waFJQYkFN?oc=5) `NEW`
+- **[Pulse Nigeria]** [Leverkusen 4–1 Frankfurt: Overlooked by Nigeria, Nathan Tella only needed two minutes to leave his mark - Pulse Nigeria](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQm1tdWlBUjVlaHdXODNIVWhReGNKblhXVjcwRG92WGpGYTZ2Wk13aW00Y2Y3MFJ2emVuekxucE4zWndjcWVuNEZhcFZGRTRxTmZpaTZPZjk2V19kNUdQdlZqMUFGOGtzS2ljS3J2dUs4RmcyeXFsRF9KU2RkQndZdk1OUjllWWE1VEczU2pMN013d2FvQ3I5VnJWdFM3c0t0QlE?oc=5) `NEW`
+- **[Pulse Nigeria]** [Ex-Barcelona star tips CAF Player of the Year to become great manager - Pulse Nigeria](https://news.google.com/rss/articles/CBMimAFBVV95cUxPNzUxeTVRRnpBT0N4cVFMbG9DdjN3a2NDTVY0U0tWVUpXUENtTW50U216RWlDUmx0VmxaM3hNMHhSRzlrMFFpeGRGc2ducVNBdFpYNVhiRFIzSmNNcWF0V2J3X3FqZXlqanpOUmhEaDhVNENXcFhVMzVaVUtQbzZ4U1ZRRkRUQXdIaGVDdXJVdkxGMHVDc0RGMQ?oc=5) `NEW`
 
 
 ---
 ## 7. ⚽ Sports Spotlight
-- **[Complete Sports]** [Euromatch NPFL: Ikorodu City Claim Slim Win Over Nasarawa United](https://www.completesports.com/euromatch-npfl-ikorodu-city-claim-slim-win-over-nasarawa-united/) `NEW`
-- **[Complete Sports]** [Man City Pile Pressure On Arsenal After 2-1 Win Over Hull](https://www.completesports.com/man-city-pile-pressure-on-arsenal-after-2-1-win-over-hull/) `NEW`
-- **[Complete Sports]** [Bundesliga: Tella Scores In Leverkusen’s Win Over Frankfurt](https://www.completesports.com/bundesliga-tella-scores-in-leverkusens-win-over-frankfurt/)
-- **[Complete Sports]** [Pochettino Vows To Stick To Game Plan Against Arsenal](https://www.completesports.com/pochettino-vows-to-stick-to-game-plan-against-arsenal/)
+- **[Complete Sports]** [Five Highs And Six Lows Of Nigerian Sports in 2026](https://www.completesports.com/five-highs-and-six-lows-of-nigerian-sports-in-2026/) `NEW`
+- **[Complete Sports]** [Ex-Man United Star Faces Formal Charges Over Alleged Abuse](https://www.completesports.com/ex-man-united-star-faces-formal-charges-over-alleged-abuse/) `NEW`
+- **[Complete Sports]** [Euromatch NPFL: Enyimba Aim To End Six-Game Winless Run Ahead Of Rivers Utd Tie](https://www.completesports.com/euromatch-npfl-enyimba-aim-to-end-six-game-winless-run-ahead-of-rivers-utd-tie/) `NEW`
+- **[Complete Sports]** [Tottenham Manager Calls Out VAR Officials Over Late Udogie Incident](https://www.completesports.com/tottenham-manager-calls-out-var-officials-over-late-udogie-incident/) `NEW`
 
 
 ---
@@ -79,7 +87,7 @@
 | Indicator | Current Rate | Baseline | Percentage Change |
 | :--- | :--- | :--- | :--- |
 | Parallel FX (Ikeja / Zone 4) | ₦1,430 – ₦1,460 / $1 | ₦461 (May '23) | +210% |
-| Official FX (NAFEM Window) | ₦1,390.37 / $1 | ₦461 (May '23) | +202% |
+| Official FX (NAFEM Window) | ₦1,390.52 / $1 | ₦461 (May '23) | +202% |
 | PMS Petrol (Lagos Metro) | ₦1,020 – ₦1,060 / L | ₦198 (May '23) | +425% |
 | PMS Petrol (Abuja & Edo) | ₦1,050 – ₦1,120 / L | ₦210 (May '23) | +414% |
 | 50kg Local Parboiled Rice | ₦85,000 – ₦95,000 | ₦32,000 (May '23) | +180% |
@@ -88,26 +96,26 @@
 ---
 ## 9. 𝕏 (Twitter) Nigeria Trends & Discourse Pulse
 ### Trending Topics
-- [Donnarumma](https://twitter.com/search?q=Donnarumma)
-- [Solanke](https://twitter.com/search?q=Solanke)
-- [Cody Gakpo](https://twitter.com/search?q=Cody%20Gakpo)
-- [#LIVTOT](https://twitter.com/search?q=%23LIVTOT)
-- [Tottenham](https://twitter.com/search?q=Tottenham)
-- [Isak](https://twitter.com/search?q=Isak)
-- [Maddison](https://twitter.com/search?q=Maddison)
-- [Barcola](https://twitter.com/search?q=Barcola)
-- [Spurs](https://twitter.com/search?q=Spurs)
-- [Dortmund](https://twitter.com/search?q=Dortmund)
-- [Erling Haaland](https://twitter.com/search?q=Erling%20Haaland)
+- [Davido](https://twitter.com/search?q=Davido)
 - [Kano](https://twitter.com/search?q=Kano)
+- [Christmas](https://twitter.com/search?q=Christmas)
+- [Arsenal](https://twitter.com/search?q=Arsenal)
+- [Donnarumma](https://twitter.com/search?q=Donnarumma)
+- [Santa](https://twitter.com/search?q=Santa)
+- [Lagos](https://twitter.com/search?q=Lagos)
+- [Blessed Sunday](https://twitter.com/search?q=Blessed%20Sunday)
+- [Real Sociedad](https://twitter.com/search?q=Real%20Sociedad)
+- [Bovi](https://twitter.com/search?q=Bovi)
+- [Zoey](https://twitter.com/search?q=Zoey)
+- [Cody Gakpo](https://twitter.com/search?q=Cody%20Gakpo)
 
 ### Discourse Wire
+- [NIGERIA IS OPENING NEW MARKETS FOR OUR FARMERS. 1: President @officialABAT has assented to the repeal of Nigeria’s 1989 Export Prohibition Act, removing restrictions on the export of key agricultural commodities, including beans, cassava, maize, - X](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xMkpUTWlXUGtlMTZPUWV2SURieUZXYnh4SDlyemczUkhCbjhxVjZ5Vk9qSTB0VWlBX1NuWER2d1NzQlVaOWxEZ3h3NFA4Z0tDQjhmblkyaEFHZw?oc=5)
+- [Bayo Onanuga, OON, CON (@aonanuga1956) - X](https://news.google.com/rss/articles/CBMiP0FVX3lxTFA2eEcwWk1jT3l3eUFQRjVmSmxiaGd4NEpaZlRfSndLblNpb0RaQ2t1M1RqdWRGY3RKNlVJSF90VQ?oc=5)
+- [INEC TAKES STRONG EXCEPTION TO PETER OBI’S DEROGATORY ‘MASTER RIGGER’ REMARK, AFFIRMS AMUPITAN’S PROVEN CREDIBLE ELECTIONS RECORD ​ABUJA — The attention of the Independent National Electoral Commission (INEC) ha - X](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CZDBCNFRiNGtRYkxnbDQ1SnV4bzFKcVJyaG9fMTlRRjlldnBWZ3lnZE9iRWF5dkpRaGpodlh4WnlGeVhJOW1ucWpFamtOZXI1ZEM5eEMyVHVMUDh2aVZudG9B?oc=5)
+- [2027 Elections: No Political Ambition Is Worth Any Nigerian’s Life, INEC Chairman Warns The Chairman of the Independent National Electoral Commission (INEC), Professor Joash O. Amupitan, SAN, has warned political parties and their supporters against vi - X](https://news.google.com/rss/articles/CBMiYkFVX3lxTE13eFpvZVNtVU1rVnR2ZjZWSnRtUl9KMlBORkgwQi1laDNxVU12WHd0M1RmUzFURDczaFNwSUVSVUwwM1pXNTVPaW00NkJmNlRLSFl6dDlhSEtXTDh4WlVTTTFB?oc=5)
+- [The Independent National Electoral Commission (INEC) came under scrutiny at the National Assembly yesterday over its introduction of a new election form, EEC8A, designed to prevent over-voting in the 2027 general election. https://t.co/Pxxxloaur9 - X](https://news.google.com/rss/articles/CBMieEFVX3lxTE9qemx4bE13RFZnM09RekNYb3Y3VkNnU2lsLWVKR0l1bm52WElwcWJwMUlWZVJtLUU4Qi1ZQ2RCVnZPVVlMZ2RCa3htVXhQOGpjZVNhbVF2WkVtdTg3LXkteU5zTEhkNFFjWTNYNnhYd2VBZHJROS0zeQ?oc=5)
 - [Tinubu fails to show up at his own scheduled “Mother of All Campaigns” event in Kano today. His spokesperson, Bayo Onanuga, reportedly blamed his absence on “inclement weather”. Vice President Kashim Shettima has been dispatched to stand in for him. - X](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzcE9ZcHpfTHVZWlhneTZ3UHk0VkpqWVhET3E3RnRkcURoWHFPcGhHRHRzQkx4R2R1akdsdzZOTlE0M0g1Mkxzd0R1SnFvTDN5MTFBMWxJOFFRamFFdHFyaw?oc=5)
-- [Former Kogi State Governor Yahaya Bello exposes TINUBU’s wonder along Abuja Kaduna Road tonight, on his way to Kano…. ©️@OfficialGYBKogi - X](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CanItLXpCQXBlS0lpR2pWa2RLeHR1SDJTUm5nMV8xYVBleTUtbnhaQ0hMMEEyTGlqMzgzXzVsdXlJWThkU1F2WXQ5RXhqOThXTVhiT3FQT05pWDNFbkJmdnNUQ1ZQZw?oc=5)
-- [Kano State Governor Abba Kabir Yusuf has named the newly completed Tal’udu Flyover after President Bola Ahmed Tinubu. The bridge will now be known as the Bola Ahmed Tinubu Flyover. - X](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIdGZhcFFGeFh2bGEzMzhfV0FyYVRPTmxHajR4eGpXVXBmZ21QdlhRSjZndXFFR0RyUTd2UVFLVTdacV9PLV82SGdQWVlmdXpCOUw2T0NUTTNBeFg4LUc3dQ?oc=5)
-- ["There's nothing like Obidient Movement in NDC anymore. Dickson has destroyed. Dickson said no to it. He is forming his own group. Dickson is Obi's problem in this election. I believe he's been paid off to ***** Obi up..." - Emeka Ike - X](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMTEx4bE0ySEtSMkFacTk1TTU5QVpNT19GQWUzcVZ6cGlpUlVURTVTQ05jX3N3by1ULVRveGJCRWpqM2xLRHA2elpCRWlQRVRKNF8zYzBublBxY1c1VXhlbF9yWFA?oc=5)
-- [Amid Bereaved Families of Plateau: Human Life Is Sacred, and Every Nigerian Life Matters. Today, December 16th morning, I departed Bauchi and travelled via Jos to Barkin Ladi in Plateau State, where I visited communities affected by the recent devastating - X](https://news.google.com/rss/articles/CBMiXkFVX3lxTE11QVNSVEhqcGJqZGhfZU00eDFkUjNPMGZLREw1MkxjT2xGanl3eGZQaU1YT29ZS2VfMHpnTjFzZmtIMXU3bFFMSkZuYmlkX2ZMTUhqc0gydzI5aTNUMXc?oc=5)
-- [Nigeria's Naira is Africa's best performing currency against the US dollar in 2026. The Naira has gained 3.4% against the US Dollar this year. Zambia's Kwacha comes in second place with a 1.9% gain rate. - X](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04MHlWNExobEUwOHZoT21aWmN2OXNJS2preFluSWVnV1h3VGtSbmJNM3pzRzVmYVI4bUk2dHRyWjZZdHNGTGM2TDVJR3hZR0tRdmI1bVYyUUE2RGh5YnhtcXZ2cHV4QXc?oc=5)
 
 ---
 ## 10. Instagram Viral & Social News Watch
